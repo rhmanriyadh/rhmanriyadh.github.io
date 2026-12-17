@@ -184,7 +184,7 @@ footer .mono{color:var(--ink)}
         <p class="lede">I'm a sophomore in Software Engineering & Security at AUK. I like knowing how things work underneath: memory, servers, networks, and how each of them breaks.</p>
         <p class="mute">I learn by building and checking my own work. Outside class I coordinate events for the HacAUK tech club, and handle data for the AUK Student Government. Next I'm aiming for a master's in Software Engineering, in Machine Learning or Cybersecurity.</p>
         <div class="facts">
-          <div><span>GPA</span>3.97 / 4.00</div>
+          <div><span>GPA</span>3.98 / 4.00</div>
           <div><span>Graduating</span>2029</div>
           <div><span>Based in</span>Duhok, Iraq</div>
           <div><span>Speaks</span>Arabic, English, Kurdish</div>
@@ -246,7 +246,7 @@ footer .mono{color:var(--ink)}
     <div class="wrap edu">
       <div>
         <div class="addr" style="--c:var(--yellow)">0x2800<b>.edu</b><i></i></div>
-        <div class="gpa display">3.97</div>
+        <div class="gpa display">3.98</div>
         <span class="meter"><i></i></span>
         <div class="mute">Cumulative GPA out of 4.00</div>
         <p style="margin-top:22px"><b>The American University of Kurdistan</b><br><span class="mute">B.Sc. Software Engineering & Security · 2025 to 2029</span></p>
@@ -317,7 +317,7 @@ footer .mono{color:var(--ink)}
   const projects = [
     {big:1, c:"var(--blue)", g:"C++", t:"Task Manager Application", m:"OOP final project · Spring 2026 · supervised by Dr. Shamal Al-Dohuki",
      p:["Designed and built a task manager in C++ as the Object-Oriented Programming final project.","Used classes, inheritance and polymorphism, with a header and source file per class plus a main driver."], tags:["C++","OOP","File I/O"]},
-    {big:1, c:"var(--yellow)", g:"://", t:"Spot the Scam", m:"Web Design · Fall 2026 · supervised by Dr. Abdulhakeem Mohammed", s:"in progress",
+    {big:1, c:"var(--yellow)", g:"://", t:"Spot the Scam", m:"Web Design · Fall 2026 · supervised by Dr. Abdulhakeem Mohammed",
      p:["Multi-page web app that trains people to recognise phishing and scam messages.","Includes a password checker and short learning pages."], tags:["HTML","CSS","JavaScript","Security awareness"]},
     {c:"#B794F6", g:"SRS", t:"Gym Membership & Class Booking System", m:"Software Engineering · Fall 2026 · supervised by Dr. Dara Sherwani",
      p:["Wrote the Software Requirements Specification, covering everything from memberships and class booking to payments and check-in.","Modelled the system with use case, activity, sequence, class and ER diagrams."], tags:["SRS","UML","ER diagram","Requirements"]},
@@ -358,11 +358,10 @@ footer .mono{color:var(--ink)}
   document.getElementById("stack").innerHTML = frames.map(([c, f, o, d], i) => `
     <li class="frame" style="--c:${c}"><span class="n">#${i}</span><div class="f">${f}<small>${o}</small></div><p>${d}</p></li>`).join("");
 
-  const now = ["Server Administration and Network Security", "Programming in Python", "Web Design", "Software Engineering"];
-  const done = ["Intro to Programming (C++)", "Object-Oriented Programming", "Discrete Mathematics", "Network Essentials", "Human-Computer Interaction", "Principles of Information Systems", "Principles of Management", "Algebra", "Academic Writing"];
-  document.getElementById("courses").innerHTML =
-    now.map(c => `<li><span>${c}</span><em>running</em></li>`).join("") +
-    done.map(c => `<li><span>${c}</span></li>`).join("");
+  const courses = ["Foundations of Programming in Python", "Software Engineering", "Server Administration and Network Security", "Web Design",
+    "Intro to Programming (C++)", "Object-Oriented Programming", "Discrete Mathematics", "Network Essentials", "Human-Computer Interaction",
+    "Principles of Information Systems", "Principles of Management", "Algebra", "Academic Writing"];
+  document.getElementById("courses").innerHTML = courses.map(c => `<li><span>${c}</span></li>`).join("");
 
   document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(b.dataset.v); b.textContent = "Copied"; }
